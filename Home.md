@@ -1,3 +1,6 @@
+# This page is a placeholder. I'll update/improve it later
+
+
 ## Tasks
 Finding trims through normal methods will unlock their corresponding task, but clear the vanilla template. Completing its task will give the player ownership over the trim alongside the 4 templates which won't be cleared, preventing other players from doing the task. Anyone can check whether or not a task has been completed by either checking advancements or the owner list.
 
@@ -24,7 +27,7 @@ This datapack also adds 9 (Technically 10) custom materials, which instead of gi
 # Commands
 Any player can run `/trigger TrimCMDs.BLUE` whenever they want to open up a menu of multiple options, such as removing the trim from your armor, transferring ownership, viewing owners, etc.
 <details><summary> Menu Options </summary>
-.
+
 <details><summary> [Abilities] </summary>
   Ever been abandonded by your friend since you're constantly blinding them with that really cool Silence trim? No..? Great cause I have(n't) and you could, so now you can run this wonderful command if you want to completely toggle all effects of your trim as if you didn't even have it equipped, possibly with another command in the future to directly trust certain players instead of disabling your trim entirely.
 </details>
