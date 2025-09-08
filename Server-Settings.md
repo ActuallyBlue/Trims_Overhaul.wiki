@@ -1,0 +1,1 @@
+Explain every setting in more detail and how they can be changed
