@@ -1,0 +1,1 @@
+Explain template clearing, combat, ownership, etc.
