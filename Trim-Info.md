@@ -1,0 +1,1 @@
+List the quest, task, and abilities of every trim.. Maybe just do 18 pages instead?
