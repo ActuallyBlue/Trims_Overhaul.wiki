@@ -1,5 +1,48 @@
-# This page is a placeholder. I'll update/improve it later
+# This wiki is a work in progress.
+If you have any suggestions or questions, let me know.
 
+Most of the written information is assuming it's a vanilla world with default settings, and the player is in survival.\
+If something isn't working, try testing it out in survival, or confirm that basic things like the main menu work. Ask for help in the [Discord](https://discord.gg/TsC8AnaZeV) if you're still having trouble.
+
+Paper servers should be supported except for a few cases where Paper randomly decides to delete a player's scoreboard data, or abilities that make you move too fast.
+
+---
+
+## [Ownership & Templates](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/1.-Ownership-&-Templates)
+How the ownership system works alongside template security
+
+## [Vanilla & Custom Materials](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/2.-Vanilla-&-Custom-Materials)
+Lists every material, including how it works with extra comparisons and notes.
+
+
+## [Menu & Settings](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/3.-Menus-&-Settings)
+The main menu, alongside all of its buttons to change certain player-settings or open menus.\
+Also lists every available setting in-game, used to customize how some things (like abilities or objectives) function\
+ ^ Also acts as a "universal" page since it explains some systems like RTD and Owner Finder since they're settings
+
+## [Abilities, Quests, and Tasks](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/4.-Abilities,-Quests,-and-Tasks.)
+Lists every ability for every trim. They all also include a "progression" field which explain its task, quest, and how you obtain the template in vanilla.
+
+## [Frequently Asked Questsions](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/5.-Frequently-Asked-Questions)
+Questions that are commonly asked, even if they fit well into any of the other pages, including the exact uses of the resource pack.
+
+## [Administration & Testing](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/6.-Administration-&-Testing)
+Tools and features to help out admins in various ways such as unique debug settings, bypassing some restraints, etc.
+
+
+
+
+
+\
+\
+\
+\
+\
+\
+\
+
+
+<details><summary> Old Modrinth Page </summary>
 
 ## Tasks
 Finding trims through normal methods will unlock their corresponding task, but clear the vanilla template. Completing its task will give the player ownership over the trim alongside the 4 templates which won't be cleared, preventing other players from doing the task. Anyone can check whether or not a task has been completed by either checking advancements or the owner list.
@@ -54,4 +97,5 @@ Any player can run `/trigger TrimCMDs.BLUE` whenever they want to open up a menu
 
 The [HELP] option just gives information about the option when it's hovered, incase the player doesn't know about this page.
 
+</details>
 </details>
