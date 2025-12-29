@@ -1,48 +1,48 @@
-# This wiki is a work in progress.
-If you have any suggestions or questions, let me know.
+# **Trims Overhaul Wikipedia**
+
+
+
+If you have any suggestions or questions, then feel free to let me know in the [Discord](https://discord.gg/TsC8AnaZeV).
 
 Most of the written information is assuming it's a vanilla world with default settings, and the player is in survival.\
-If something isn't working, try testing it out in survival, or confirm that basic things like the main menu work. Ask for help in the [Discord](https://discord.gg/TsC8AnaZeV) if you're still having trouble.
-
-Paper servers should be supported except for a few cases where Paper randomly decides to delete a player's scoreboard data, or abilities that make you move too fast.
+If something isn't working, try testing it out in survival, or confirm that basic things like the main menu work. Ask for help in the [Discord](https://discord.gg/TsC8AnaZeV) whenever you're having trouble.
 
 ---
 
-## [Ownership & Templates](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/1.-Ownership-&-Templates)
-How the ownership system works alongside template security
+## **[Ownership & Templates](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/1.-Ownership-&-Templates)**
+> Explains the ownership system (how you obtain trims and use their abilities), alongside the various systems in place to protect templates like why templates are always cleared from player inventories.
+<br>
 
-## [Vanilla & Custom Materials](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/2.-Vanilla-&-Custom-Materials)
-Lists every material, including how it works with extra comparisons and notes.
+## **[Vanilla & Custom Materials](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/2.-Vanilla-&-Custom-Materials)**
+> A full list of every vanilla and custom material, alongside their exact effects, synergy, and extra notes and comparisons to help you understand attributes. This includes an explanation of the Dragon Egg, which has a unique and powerful effect(s).
+<br>
 
+## **[Menu & Settings](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/3.-Menus-&-Settings)**
+> The main menu, which gives access to various menus to help the user, or personal settings to modify their active trim.\
+> Two of the main menus are [Settings] and [Owners], which can display and explain all the settings in the pack, or reveal who currently owns what trims
+<br>
 
-## [Menu & Settings](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/3.-Menus-&-Settings)
-The main menu, alongside all of its buttons to change certain player-settings or open menus.\
-Also lists every available setting in-game, used to customize how some things (like abilities or objectives) function\
- ^ Also acts as a "universal" page since it explains some systems like RTD and Owner Finder since they're settings
+## **[Abilities, Quests, and Tasks](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/4.-Abilities,-Quests,-and-Tasks.)**
+> A large list of every single trim, alongside their abilities with extra details that aren't available in-game.\
+> There is also a "progression" dropdown at the bottom of each trim which states how you obtain the template in vanilla, its task, and all the information about its quest
+<br>
 
-## [Abilities, Quests, and Tasks](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/4.-Abilities,-Quests,-and-Tasks.)
-Lists every ability for every trim. They all also include a "progression" field which explain its task, quest, and how you obtain the template in vanilla.
+## **[Frequently Asked Questsions](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/5.-Frequently-Asked-Questions)**
+> Some questions that are commonly asked, even if they fit well into any of the other pages, including the exact uses of the resource pack.
+<br>
 
-## [Frequently Asked Questsions](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/5.-Frequently-Asked-Questions)
-Questions that are commonly asked, even if they fit well into any of the other pages, including the exact uses of the resource pack.
+## **[Administration & Testing](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/6.-Administration-&-Testing)**
+> Multiple hidden options and extra commands to help out admins in managing servers, such as unique debug settings, bypassing some restraints, changing difficult task values, managing trim ownership, etc.
 
-## [Administration & Testing](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/6.-Administration-&-Testing)
-Tools and features to help out admins in various ways such as unique debug settings, bypassing some restraints, etc.
-
-
-
-
-
-\
-\
-\
-\
-\
-\
-\
+<br>
+<br>
+<br>
+<br>
 
 
 <details><summary> Old Modrinth Page </summary>
+
+> NOTE: This is here just to be here, incase it might answer some random question. A lot of this information is outdated, so tread carefully if you read through it.
 
 ## Tasks
 Finding trims through normal methods will unlock their corresponding task, but clear the vanilla template. Completing its task will give the player ownership over the trim alongside the 4 templates which won't be cleared, preventing other players from doing the task. Anyone can check whether or not a task has been completed by either checking advancements or the owner list.
@@ -60,9 +60,9 @@ This datapack also adds 9 (Technically 10) custom materials, which instead of gi
 
 <details><summary> Resource Pack </summary>
   The resource pack isn't *needed*, but it is reccomended for when players get empowered trims, otherwise some armor and death messages won't display properly. It also fixes Z-Fighting for trims.
- 
+
 .
-  
+
   If you want a download link to use in your server, feel free to use this link:
 - https://cdn.modrinth.com/data/5Ctqqnuc/versions/1yHIPL8Z/Trims%20Resources.zip
 </details>
@@ -86,11 +86,11 @@ Any player can run `/trigger TrimCMDs.BLUE` whenever they want to open up a menu
 <details><summary> [Settings] </summary>
   Ingame, there are dozens of functions you can use to modify parts of the datapack if you felt like it, like task status (everyone can do, nobody can do, only owner can do), per-trim usage (if the datapack will detect them wearing it), the modified keep inventory, one-trim-per-player, template requirement, etc. You can get a book to give you more information by typing /function blue:tr/settings/guide, or pressing [Settings] in /trigger TrimCMDs.BLUE to view the current non-default server settings.
 </details>
-  
+
 <details><summary> [Transfer] </summary>
   If you completed a task but you want someone else to use the trim (Or possibly progress the task if manually re-enabled by an admin), you can run this command to gain a harmless book. Hitting a player with this book will then mark them as your target for whatever trim you choose to transfer, selected by clicking on text within the book itself. After you click confirm on the confirmation message, it'll either safely transfer the ownership and the 4 templates from your first hotbar slot to the target's first hotbar slot if empty, or instantly take the trim off your armor and apply it to the targets armor if it isn't already trimmed. If neither of these conditions are met, then the ownership transfer will automatically cancel.
 </details>
-  
+
 <details><summary> [Info] </summary>
   Can't bother opening this page or remembering what you were told upon completing the task? Fear no more! This option will give you a few numbers to click on which correspond to the order you've received messages for the trim you currently have equipped, [1] being completion, and [2] being empowerment if it has one and you've seen it. A certain adventerous trim has more numbers.
 </details>
