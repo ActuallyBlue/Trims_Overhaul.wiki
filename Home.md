@@ -1,10 +1,12 @@
 # **Trims Overhaul Wikipedia**
 
+This *datapack* gives every trim unique powers, but picking up a template is used to unlock its corresponding objective which you'll need to be the first to complete in order to obtain ownership over it which also gives you usable true templates to put on your armor, where you'll then be able to use its powers. All with a custom menu to help players in their journey, or various server settings to customize the pack to almost perfectly fit into your server.
 
+<br>
 
-If you have any suggestions or questions, then feel free to let me know in the [Discord](https://discord.gg/TsC8AnaZeV).
+If you have any suggestions or questions, then feel free to let me (blue) know in the [Discord](https://discord.gg/TsC8AnaZeV).
 
-Most of the written information is assuming it's a vanilla world with default settings, and the player is in survival.\
+Most of the written information is assuming it's a normal world with default settings, and the player is in survival - but the pack still has a lot of compatibility for most cases.\
 If something isn't working, try testing it out in survival, or confirm that basic things like the main menu work. Ask for help in the [Discord](https://discord.gg/TsC8AnaZeV) whenever you're having trouble.
 
 ---
@@ -44,30 +46,32 @@ If something isn't working, try testing it out in survival, or confirm that basi
 
 > NOTE: This is here just to be here, incase it might answer some random question. A lot of this information is outdated, so tread carefully if you read through it.
 
-## Tasks
+ **Tasks**\
 Finding trims through normal methods will unlock their corresponding task, but clear the vanilla template. Completing its task will give the player ownership over the trim alongside the 4 templates which won't be cleared, preventing other players from doing the task. Anyone can check whether or not a task has been completed by either checking advancements or the owner list.
 
-### Ownership
+ **Ownership**\
 Players permanently keep their ownership status over a trim until killed by or transferred to another player, and there is no limit to how many a player can own at once. Owning a trim lets them hold the templates and use the trim's powers when worn, with multiple systems in place to make sure the owner keeps the trims. If another player manages to get the armor despite not being the owner, then there'll be a faint particle trail in the direction of the owner if they're online
 
-## Trims
+ **Trims**\
 Instead of trims just being cosmetic, they now empower their owner when worn in a full set, usually giving simple things like potion effects/immunity, particles, and a simple ability that relies on specific conditions. Every trim has a material it's "extra compatible" with which will improve the set bonus of the material, except for the 9 custom materials which will instead "empower" their trim.
 
-### Materials
+ **Materials**\
 Every vanilla material except for amethyst will give a small, stackable bonus to one of the player's attributes (Speed, Damage, Health, etc), which get stronger when worn in a full set, possibly being further improved when used with the trim it's more compatible with.
 This datapack also adds 9 (Technically 10) custom materials, which instead of giving small bonuses per piece, they'll empower it's corresponding trim when used together.
 
 
 <details><summary> Resource Pack </summary>
-  The resource pack isn't *needed*, but it is reccomended for when players get empowered trims, otherwise some armor and death messages won't display properly. It also fixes Z-Fighting for trims.
+  The resource pack isn't *needed*, but it is recommended for when players get empowered trims, otherwise some armor and death messages won't display properly. It also fixes Z-Fighting for trims.
 
-.
+<br>
 
-  If you want a download link to use in your server, feel free to use this link:
-- https://cdn.modrinth.com/data/5Ctqqnuc/versions/1yHIPL8Z/Trims%20Resources.zip
+  If you want a direct download link to use in your server, feel free to use this link for 3.1.2:\
+https://cdn.modrinth.com/data/5Ctqqnuc/versions/1lYWXttJ/trims_overhaul-RP-v3.1.2.zip
+<br>
+You can also ask for an updated one if you don't know how to get it from Modrinth directly.
 </details>
 
-# Commands
+ Commands\
 Any player can run `/trigger TrimCMDs.BLUE` whenever they want to open up a menu of multiple options, such as removing the trim from your armor, transferring ownership, viewing owners, etc.
 <details><summary> Menu Options </summary>
 
@@ -92,7 +96,7 @@ Any player can run `/trigger TrimCMDs.BLUE` whenever they want to open up a menu
 </details>
 
 <details><summary> [Info] </summary>
-  Can't bother opening this page or remembering what you were told upon completing the task? Fear no more! This option will give you a few numbers to click on which correspond to the order you've received messages for the trim you currently have equipped, [1] being completion, and [2] being empowerment if it has one and you've seen it. A certain adventerous trim has more numbers.
+  Can't bother opening this page or remembering what you were told upon completing the task? Fear no more! This option will give you a few numbers to click on which correspond to the order you've received messages for the trim you currently have equipped, [1] being completion, and [2] being empowerment if it has one and you've seen it. A certain adventurous trim has more numbers.
 </details>
 
 The [HELP] option just gives information about the option when it's hovered, incase the player doesn't know about this page.
