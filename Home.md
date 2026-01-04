@@ -25,7 +25,7 @@ If something isn't working as expected, try testing it out in survival, or confi
 > Two of the main menus are [Settings] and [Owners], which can display and explain all the settings in the pack, or reveal who currently owns what trims
 <br>
 
-## **[Abilities, Quests, and Tasks](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/4.-Abilities,-Quests,-and-Tasks)**
+## **[Abilities, Quests, and Tasks](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/4.-Abilities,-Quests,-and-Tasks.)**
 > A large list of every single trim, alongside their abilities with extra details that aren't available in-game.\
 > There is also a "progression" dropdown at the bottom of each trim which states how you obtain the template in vanilla, its task, and all the information about its quest
 <br>
