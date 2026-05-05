@@ -36,7 +36,7 @@ Ask for help in the [Discord](https://discord.gg/TsC8AnaZeV) whenever you're hav
 > Two of the main sub-menus are [Settings] and [Owners], which can display and explain all the settings in the pack, or reveal who currently owns what trims
 <br>
 
-## **[Abilities, Quests, and Tasks](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/4.-Abilities,-Quests,-and-Tasks)**
+## **[Abilities, Quests, & Tasks](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/4.-Abilities,-Quests,-&-Tasks)**
 > A large list of every single trim, alongside their abilities with extra details that aren't available in-game.\
 > There is also a "progression" dropdown at the bottom of each trim which states how you obtain the template in vanilla, and all of its possible objectives
 <br>
@@ -62,14 +62,14 @@ Ask for help in the [Discord](https://discord.gg/TsC8AnaZeV) whenever you're hav
 Finding trims through normal methods will unlock their corresponding task, but clear the vanilla template. Completing its task will give the player ownership over the trim alongside the 4 templates which won't be cleared, preventing other players from doing the task. Anyone can check whether or not a task has been completed by either checking advancements or the owner list.
 
  **Ownership**\
-Players permanently keep their ownership status over a trim until killed by or transferred to another player, and there is no limit to how many a player can own at once. Owning a trim let's them hold the templates and use the trim's powers when worn, with multiple systems in place to make sure the owner keeps the trims. If another player manages to get the armor despite not being the owner, then there'll be a faint particle trail in the direction of the owner if they're online
+Players permanently keep their ownership status over a trim until killed by or transferred to another player, and there is no limit to how many a player can own at once. Owning a trim lets them hold the templates and use the trim's powers when worn, with multiple systems in place to make sure the owner keeps the trims. If another player manages to get the armor despite not being the owner, then there'll be a faint particle trail in the direction of the owner if they're online
 
  **Trims**\
 Instead of trims just being cosmetic, they now empower their owner when worn in a full set, usually giving simple things like potion effects/immunity, particles, and a simple ability that relies on specific conditions. Every trim has a material it's "extra compatible" with which will improve the set bonus of the material, except for the 9 custom materials which will instead "empower" their trim.
 
  **Materials**\
 Every vanilla material except for amethyst will give a small, stackable bonus to one of the player's attributes (Speed, Damage, Health, etc), which get stronger when worn in a full set, possibly being further improved when used with the trim it's more compatible with.
-This datapack also adds 9 (Technically 10) custom materials, which instead of giving small bonuses per piece, they'll empower it's corresponding trim when used together.
+This datapack also adds 9 (Technically 10) custom materials, which instead of giving small bonuses per piece, they'll empower its corresponding trim when used together.
 
 
 <details><summary> Resource Pack </summary>
