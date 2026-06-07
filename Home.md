@@ -1,44 +1,37 @@
 # **Trims Overhaul Wikipedia**
 
-This *datapack* gives every trim unique powers, but picking up a template is used to unlock its corresponding objective which you need to be the first to complete in order to obtain transferrable ownership over it which also gives you usable true templates. **The server settings can change all of this**\
-These templates can then be put on your armor, where you'll then be able to use its powers as the owner - all with a custom menu to help players in their journey, or various server settings to customize the pack to almost fit perfectly into your server.
-
+This *datapack* gives every trim a unique set of abilities, with numerous settings including a way to enable and customize a full questing system to obtain trims\
+Has quick guides, messages, and menus across the entire pack to help users learn more about it, if not just their current trim.
 
 If you have any suggestions or questions, then feel free to let me (blue) know in the [Discord](https://discord.gg/TsC8AnaZeV).
 
 
-
-Most of the written information is assuming it's a normal world with default settings, and the player is in survival - but the pack still has a lot of compatibility for most cases.\
+Most of the written information is assuming it's a normal world with default settings (+ ownership & objective explanations), and the player is in survival - but the pack still has a lot of compatibility for most cases.\
 If something isn't working as expected, try testing it out in survival, or confirm that basic things like the main menu work. 
 Ask for help in the [Discord](https://discord.gg/TsC8AnaZeV) whenever you're having trouble - possibly with a screenshot of your chat after running `/function blue:tr/debug/get_world_data`
 
 ---
 
 
-## **Getting Started**
-- Find any armor trim template in the world - it'll be cleared from your inventory, but that's intentional
-- That unlocks a hidden objective, complete it before anyone else to claim ownership over that trim, alongside 4 "True" templates
-- Trim your armor using any material and the templates given upon completion. Note you can untrim your armor by placing a Smithing Table on top of another
-- Admist your journey, run `/trigger Trims_Menu.BLUE` for various features to help out like trusting other players.
+> Run `/trigger Trims_Menu.BLUE` to open the main menu, which will help you in the future.
+
+
+## **[Abilities, Quests, & Tasks](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/1.-Abilities,-Quests,-&-Tasks)**
+> A large list of every single trim, alongside their abilities with extra details that aren't available in-game.\
+> There is also a "progression" dropdown at the bottom of each trim which states how you obtain the template in vanilla, and all of its possible objectives
 <br>
 
-
-## **[Ownership & Templates](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/1.-Ownership-&-Templates)**
-> Explains the ownership system (how you obtain trims and use their abilities), alongside the various systems in place to protect templates like why templates are always cleared from player inventories and how to obtain more.
-<br>
-
-## **[Vanilla & Custom Materials](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/2.-Vanilla-&-Custom-Materials)**
-> A full list of every vanilla and custom material, alongside their exact effects and synergy with extra notes & comparisons to help you understand their increases. This includes an explanation of the Dragon Egg, which has a unique and powerful effect(s).
+## **[Material Bonuses & Dragon Egg](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/2.-Material-Bonuses-&-Dragon-Egg)**
+> A full list of every vanilla material, alongside their exact effects with extra notes & comparisons to help you understand their increases. This includes an explanation of the Dragon Egg, which has a unique and powerful effect.
 <br>
 
 ## **[Menu & Settings](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/3.-Menus-&-Settings)**
 > The main menu, which gives access to various sub-menus to help the user, or personal settings that modify their active trim.\
-> Two of the main sub-menus are [Settings] and [Owners], which can display and explain all the settings in the pack, or reveal who currently owns what trims
+> Two of the main sub-menus are [Settings] and [Info], which can display and explain all the settings in the pack, or let you learn about your current trim and possibly objectives.
 <br>
 
-## **[Abilities, Quests, & Tasks](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/4.-Abilities,-Quests,-&-Tasks)**
-> A large list of every single trim, alongside their abilities with extra details that aren't available in-game.\
-> There is also a "progression" dropdown at the bottom of each trim which states how you obtain the template in vanilla, and all of its possible objectives
+## **[Ownership & Templates](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/4.-Ownership-&-Templates)**
+> Explains the ownership system (how you obtain trims and use their abilities), alongside the various systems in place to protect templates like why templates are always cleared from player inventories and how to obtain more.
 <br>
 
 ## **[Frequently Asked Questions](https://github.com/ActuallyBlue/Trims_Overhaul/wiki/5.-Frequently-Asked-Questions)**
